@@ -1,5 +1,7 @@
 # Paruchan Quest Log
 
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 Native Android MVP for a private two-person quest tracker.
 
 The app stores all quest data locally in `filesDir/questlog.json`. Android cloud backup is disabled. There are no accounts, no server, no database, and no built-in AI image generation. The app also keeps private daily local snapshots under `filesDir/questlog-backups/`, retaining the newest 10 copies. For uninstall-safe backups, the Files screen can write `paruchan-quest-log-latest.json` plus the newest 10 dated copies into a user-picked folder.
